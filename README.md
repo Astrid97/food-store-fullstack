@@ -7,8 +7,8 @@ Aplicación web Full Stack para un negocio de comidas construida con **FastAPI +
 
 ## 🔗 Enlaces de Entrega (`CE-01` y `CE-07`)
 
-- **Repositorio público de GitHub:** `<PEGAR_URL_DEL_REPOSITORIO_GITHUB>`
-- **Video de demostración (10 a 15 min):** `<PEGAR_LINK_PUBLICO_DEL_VIDEO>`
+- **Repositorio público de GitHub:** `https://github.com/Astrid97/food-store-fullstack`
+- **Video de demostración (10 a 15 min):** `https://drive.google.com/file/d/1gkL7BHEhXRdjT-uW0OSydA_SJruZ4I93/view?usp=sharing`
 
 ---
 
