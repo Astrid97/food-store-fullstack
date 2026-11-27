@@ -1,0 +1,44 @@
+# =========================
+# Variables de entorno (nunca subir secretos)
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Python / Backend
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+*.db
+*.sqlite3
+
+# =========================
+# Node / Frontend
+# =========================
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# =========================
+# Editores / SO / Logs
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+logs/
+
+# =========================
+# Archivos de consigna / temporales
+# =========================
+TPI_Food_Store.pdf

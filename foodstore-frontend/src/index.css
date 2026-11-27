@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand: #f59e0b;
+  --color-brand-hover: #d97706;
+  --color-brand-text: #1c1917;
+  --color-secondary: #57534e;
+  --color-success: #16a34a;
+  --color-error: #dc2626;
+}
+
+@layer components {
+  .input-base {
+    @apply w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2 text-sm text-stone-900 transition
+      focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-brand
+      disabled:cursor-not-allowed disabled:bg-stone-100 disabled:opacity-60
+      dark:border-stone-700 dark:bg-stone-800 dark:text-stone-100 dark:placeholder:text-stone-400
+      dark:disabled:bg-stone-900;
+  }
+}
